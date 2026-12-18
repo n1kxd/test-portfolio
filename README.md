@@ -1,7 +1,7 @@
-# test-portfoli
+# test-portfolio
 
 Это - мое портфолио как ручного тестировщика, в данном тексте хочу написать основную информацию обо мне
 
 ## Окружение
-- ПК: windows 10, 1366x768
-- Телефон: Samsung galaxy A06, android 16
+- ПК: Windows 10, 1366x768
+- Телефон: Samsung Galaxy A06, Android 16
